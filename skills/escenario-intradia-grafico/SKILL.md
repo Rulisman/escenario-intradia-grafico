@@ -17,6 +17,7 @@ Etiquetas de fuerza de cada regla: [E] evidencia empírica u oficial, [P] práct
    - Asia (00:00-07:00 GMT): solo marcar ASH/ASL. No hay escenario operable, solo preparación.
    - Londres KZ (07:00-10:00 GMT) y solapamiento Londres-NY (12:00-15:00 GMT): ventanas operables [E concentración de volumen].
    - Fix WMR 16:00 Londres (±15 min): no abrir; un movimiento en el fix no es BOS ni CHoCH [E Evans 2018].
+   - De 15:00 a 17:00 GMT: no abrir operaciones nuevas, aunque salte el gatillo; solo gestionar lo ya abierto. Las entradas pendientes caducan a las 15:00 GMT [H].
    - Desde 17:00 GMT: no abrir operaciones nuevas [E/H Osler, tarde NY].
 3. Buscar en la web el calendario económico del día (noticias USD/EUR) y clasificar cada evento por niveles (actualizado el 23/11; las ventanas anteriores eran demasiado anchas y dejaban sesiones enteras sin operar):
    - NIVEL 1, binarios: decisión de tipos y rueda de prensa del BCE o de la Fed, NFP, IPC de EEUU, IPC flash de la Eurozona, PCE subyacente → no operar de 15 min antes a 30 min después; cerrar o proteger posiciones 5 min antes.
@@ -51,7 +52,7 @@ Listar, de más cercano a más lejano al precio, por encima (BSL) y por debajo (
 
 ## Paso 3 — ¿Barrido o ruptura? (el punto decisivo)
 
-Presunción por defecto: cruzar un grupo de stops suele producir CONTINUACIÓN, no giro [E Osler: continuación en 51/58 intervalos y ≥2 h; la reversión es solo algo más frecuente y dura <30 min]. Por eso no toda mecha es un sweep.
+Presunción por defecto: cruzar un grupo de stops suele producir CONTINUACIÓN, no giro [E Osler: en dólar-marco, el movimiento medio tras cruzar un número redondo superó al de niveles arbitrarios en 51 de 58 intervalos (dólar-yen 33/57, dólar-libra 36/58), con efecto de ≥2 h; la reversión es solo algo más frecuente y dura <30 min]. Por eso no toda mecha es un sweep.
 
 Para cada nivel tocado recientemente:
 - **SWEEP** = la mecha perfora y la vela M15 cierra de vuelta dentro en 1-2 velas, sin vela de seguimiento fuera. Penetración pequeña (propuesta ≤0,5×ATR M15 [H]).
