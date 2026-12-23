@@ -84,11 +84,11 @@ El escenario más probable se declara explícitamente: BUY / SELL / ESPERAR. ESP
 ## Paso 5 — Plan del escenario principal
 
 - **Entrada:** nunca en la vela de la trampa. Esperar CHoCH/BOS y entrar en el primer retest de OB/FVG (equivalente al LPS/BUEC de Wyckoff). Preferir el segundo intento (H2/L2, doble suelo/techo) si el primero falló sin nuevo extremo [P Brooks].
-- **SL:** donde se invalida el setup, más allá del extremo del sweep + colchón, y fuera de la franja 90-10 del redondo cercano [E Osler]. Nunca acercar el SL para mejorar el R:R.
+- **SL:** donde se invalida la idea, más allá del extremo del sweep + colchón, y fuera de la franja 90-10 del redondo cercano [E Osler]. Nunca acercar el SL para mejorar el R:R.
 - **TP1:** pool de liquidez interna más cercano o ~1R, unos pips ANTES del 00/50 (p. ej. 1.15970 hacia 1.16000) [E posición de los TP; H pips exactos].
 - **TP2:** liquidez externa o movimiento medido (tramo previo proyectado desde la ruptura) [P Brooks]. Si hay barrera HTF entre TP1 y TP2 → solo TP1.
 - **BE:** solo tras TP1.
-- **Tamaño (FTMO):** riesgo 0,5% por idea (máximo 1%), sumando las dos órdenes como una sola idea. Lotes = (capital × riesgo%) / (SL en pips × ~10 USD por pip y lote). Recordar que el límite diario de FTMO se mide sobre la equidad, incluido el flotante [E reglamento].
+- **Tamaño (FTMO):** riesgo 0,5% por idea (máximo 1%), sumando las dos órdenes como una sola idea. Lotes = (capital × riesgo%) / (SL en pips × ~10 USD por lote y cada 0,0001 de precio). Recordar que el límite diario de FTMO se mide sobre la equidad, incluido el flotante [E reglamento].
 - **Expectativa:** recordar que con SL ~20 pips, un objetivo de 10 pips (0,5R) exige >67% de acierto antes de costes; preferir planes donde TP2 sea alcanzable.
 
 ## Formato de respuesta
