@@ -120,10 +120,10 @@ Especificación (SVG, viewBox 380×460, legible en móvil y en modo oscuro):
   · Objetivo del escenario alternativo y gatillo del 3.º: en el color de su escenario, discontinua.
   · Referencias (PDH/PDL, máximo/mínimo del día, Asia, PWH/PWL relevantes): gris #888780 fino; el número redondo 00/50 más cercano en gris continuo.
   · Máximo ~9 niveles; si dos rótulos quedan a menos de 12 px, poner uno por debajo de su línea.
-- Texto 11-12 px, clases de texto del tema (t/ts/th), sin títulos ni prosa dentro del gráfico; <title> y <desc> con los niveles y probabilidades para accesibilidad.
+- Texto 11-12 px, clases de texto del tema (t/ts/th), sin títulos ni prosa dentro del gráfico; incluir título y descripción accesibles con los niveles y probabilidades.
 
-Cómo generarlo: calcular las coordenadas con Python (y(p) = margen_sup + (máx − p)/(máx − mín) × alto_útil; x(i) = margen_izq + ancho_vela × (i + 0,5)) y escribir el SVG en un archivo; revisarlo antes de mostrarlo (rótulos sin solaparse, todo dentro del viewBox).
-Dónde mostrarlo: en una conversación, con la herramienta de visualización inline (show_widget). En una tarea programada o cuando no haya visualización inline, guardar el SVG junto al informe (mismo nombre con extensión .svg) y enlazarlo en el informe.
+Cómo generarlo: calcular las coordenadas con código (y(p) = margen_sup + (máx − p)/(máx − mín) × alto_útil; x(i) = margen_izq + ancho_vela × (i + 0,5)) y generar el SVG; revisarlo antes de mostrarlo (rótulos sin solaparse, todo dentro del viewBox).
+Dónde mostrarlo: en una conversación, con la visualización integrada en el chat. En una tarea programada o cuando no haya visualización integrada, guardar el gráfico junto al informe y enlazarlo en él.
 
 ## Lo que NO se debe afirmar como hecho
 

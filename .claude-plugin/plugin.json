@@ -1,7 +1,7 @@
 {
   "name": "escenario-intradia-grafico",
   "displayName": "Escenario intradía EUR/USD",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lee EUR/USD (M15/H1, con H4 y D1 de contexto) y construye 2-3 escenarios intradía con probabilidad, gatillo, invalidación y plan. Educativo; no ejecuta órdenes.",
   "author": {
     "name": "Raw"
