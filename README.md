@@ -29,7 +29,7 @@ Comprueba que las condiciones de tu plataforma de gráficos permiten que un asis
 ## Qué ejecuta y qué consulta
 
 - Contiene una sola skill de texto. No incluye servidores, conectores ni programas propios.
-- Pide a Claude que mire la pestaña del gráfico y cambie su temporalidad. No toca órdenes, alertas ni dibujos.
+- Pide a Claude que mire la pestaña del gráfico y cambie su temporalidad. No toca órdenes, alertas ni dibujos, y no usa el saldo ni las posiciones que aparezcan en pantalla salvo que se lo pidas.
 - Pide a Claude que consulte la hora, busque en la web el calendario económico y genere el gráfico con un script de Python escrito en el momento.
 - No recopila datos, no envía nada al autor y no ejecuta operaciones.
 
